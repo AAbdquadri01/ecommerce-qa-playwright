@@ -1,0 +1,20 @@
+class LoginPage {
+  constructor(page) {
+    this.page = page;
+    this.usernameInput = page.locator('[data-test="username"]');
+    this.passwordInput = page.locator('[data-test="password"]');
+    this.loginButton = page.locator('[data-test="login-button"]');
+  }
+
+async goto() {
+    await this.page.goto('/', { waitUntil: 'domcontentloaded' });
+    await this.usernameInput.waitFor({ state: 'visible' });
+  }
+  async login(username = 'standard_user', password = 'secret_sauce') {
+    await this.usernameInput.fill(username);
+    await this.passwordInput.fill(password);
+    await this.loginButton.click();
+  }
+}
+
+module.exports = { LoginPage };
