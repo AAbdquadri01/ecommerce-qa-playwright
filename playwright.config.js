@@ -11,12 +11,9 @@ module.exports = defineConfig({
   },
   projects: [
     {
-      name: 'browser',
+      name: 'chromium',
       use: {
         ...devices['Desktop Chrome'],
-        launchOptions: {
-          executablePath: 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
-        },
       },
     },
   ],
