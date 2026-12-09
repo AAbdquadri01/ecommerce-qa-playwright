@@ -1,4 +1,6 @@
-# E-Commerce QA Automation & Security Verification Suite
+ # E-Commerce QA Automation & Security Verification Suite
+
+![Playwright Tests](https://github.com/AAbdquadri01/ecommerce-qa-playwright/actions/workflows/playwright.yml/badge.svg)
 
 An end-to-end automated testing portfolio built with **Playwright (JavaScript)** and the **Page Object Model (POM)** against SauceDemo, demonstrating full requirement-to-execution traceability from **Jira** and **Zephyr** through **GitHub Actions CI**.
 
