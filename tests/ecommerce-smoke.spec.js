@@ -25,7 +25,7 @@ test.describe('Sprint 1 - Ecommerce Smoke & Checkout Suite (ECQ)', () => {
 
     await expect(inventoryPage.cartBadge).toHaveText('1');
     await inventoryPage.openCart();
-    await expect(page.locator('.inventory_item_name')).toHaveText('Sauce Labs Backpack');
+    await expect(page.locator('.cart_item .inventory_item_name')).toHaveText('Sauce Labs Backpack');
   });
 
   test('@ECQ-T3 Verify checkout validation and order summary calculation', async ({ page }) => {
